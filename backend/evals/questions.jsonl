@@ -1,0 +1,30 @@
+{"id": "en-01", "question": "What percentage of classes must I attend to sit the final exam?", "doc": "student handbook", "pages": [1], "facts": ["75"]}
+{"id": "en-02", "question": "How soon must I hand in a medical certificate after returning to class?", "doc": "student handbook", "pages": [1], "facts": ["5"]}
+{"id": "en-03", "question": "How many marks is the midterm examination worth?", "doc": "student handbook", "pages": [2], "facts": ["25"]}
+{"id": "en-04", "question": "How much does it cost to get a final paper rechecked?", "doc": "student handbook", "pages": [2], "facts": ["1500"]}
+{"id": "en-05", "question": "What happens if my cumulative GPA drops below 2.00?", "doc": "student handbook", "pages": [2], "facts": ["probation"]}
+{"id": "en-06", "question": "Up to which week can I withdraw from a course?", "doc": "student handbook", "pages": [3], "facts": ["12"]}
+{"id": "en-07", "question": "How much is the fee to freeze a semester?", "doc": "student handbook", "pages": [3], "facts": ["5000"]}
+{"id": "en-08", "question": "What GPA do I need to keep the merit scholarship?", "doc": "student handbook", "pages": [4], "facts": ["3.70|3.7"]}
+{"id": "en-09", "question": "What is the income limit for the need-based scholarship?", "doc": "student handbook", "pages": [4], "facts": ["80000"]}
+{"id": "en-10", "question": "How many books can an undergraduate borrow, and for how long?", "doc": "student handbook", "pages": [5], "facts": ["4|four", "14"]}
+{"id": "ur-01", "question": "بی ایس میں داخلے کے لیے انٹرمیڈیٹ میں کتنے فیصد نمبر ضروری ہیں؟", "doc": "admissions fees", "pages": [1], "facts": ["60"]}
+{"id": "ur-02", "question": "داخلہ فارم جمع کروانے کی آخری تاریخ کیا ہے؟", "doc": "admissions fees", "pages": [1], "facts": ["31"]}
+{"id": "ur-03", "question": "میرٹ میں انٹری ٹیسٹ کا وزن کتنا ہے؟", "doc": "admissions fees", "pages": [1], "facts": ["50"]}
+{"id": "ur-04", "question": "بی ایس کمپیوٹر سائنس کی ٹیوشن فیس کتنی ہے؟", "doc": "admissions fees", "pages": [2], "facts": ["120000"]}
+{"id": "ur-05", "question": "فیس کی دوسری قسط کب تک ادا کرنی ہے؟", "doc": "admissions fees", "pages": [2], "facts": ["آٹھویں|8"]}
+{"id": "ur-06", "question": "فیس دیر سے جمع کروانے پر روزانہ کتنا جرمانہ ہے؟", "doc": "admissions fees", "pages": [2], "facts": ["200"]}
+{"id": "ur-07", "question": "داخلہ منسوخ کرنے پر فیس کتنے دن میں پوری واپس ملتی ہے؟", "doc": "admissions fees", "pages": [3], "facts": ["7|سات"]}
+{"id": "ur-08", "question": "فیس واپسی کی رقم کتنے دنوں میں بینک اکاؤنٹ میں آئے گی؟", "doc": "admissions fees", "pages": [3], "facts": ["20"]}
+{"id": "ur-09", "question": "ہاسٹل کا کرایہ فی سمسٹر کتنا ہے؟", "doc": "admissions fees", "pages": [4], "facts": ["45000"]}
+{"id": "ur-10", "question": "ہاسٹل کا گیٹ رات کو کتنے بجے بند ہوتا ہے؟", "doc": "admissions fees", "pages": [4], "facts": ["10|دس"]}
+{"id": "x-01", "question": "What is the hostel rent per semester?", "doc": "admissions fees", "pages": [4], "facts": ["45000"]}
+{"id": "x-02", "question": "Can I pay the semester fee in instalments?", "doc": "admissions fees", "pages": [2], "facts": ["60", "40"]}
+{"id": "x-03", "question": "When can guests visit the hostel?", "doc": "admissions fees", "pages": [4], "facts": ["4", "7"]}
+{"id": "x-04", "question": "لائبریری کی کتاب دیر سے واپس کرنے پر کتنا جرمانہ ہے؟", "doc": "student handbook", "pages": [5], "facts": ["20"]}
+{"id": "x-05", "question": "میرٹ اسکالرشپ کتنے فیصد ٹیوشن فیس دیتی ہے؟", "doc": "student handbook", "pages": [4], "facts": ["50"]}
+{"id": "x-06", "question": "حاضری کم از کم کتنے فیصد ہونی چاہیے؟", "doc": "student handbook", "pages": [1], "facts": ["75"]}
+{"id": "none-01", "question": "What is the salary of a lecturer?", "doc": null}
+{"id": "none-02", "question": "Does the university have a swimming pool?", "doc": null}
+{"id": "none-03", "question": "یونیورسٹی بس کا کرایہ کتنا ہے؟", "doc": null}
+{"id": "none-04", "question": "پی ایچ ڈی میں داخلے کی شرائط کیا ہیں؟", "doc": null}
