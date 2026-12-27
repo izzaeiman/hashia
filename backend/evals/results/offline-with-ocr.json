@@ -1,0 +1,294 @@
+[
+  {
+    "id": "en-01",
+    "question": "What percentage of classes must I attend to sit the final exam?",
+    "answer": "I could not find this in the documents.",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": false,
+    "wrongly_refused": true,
+    "right_language": true
+  },
+  {
+    "id": "en-02",
+    "question": "How soon must I hand in a medical certificate after returning to class?",
+    "answer": "The medical certificate must be submitted to the department office within 5 working days of returning to class. [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "en-03",
+    "question": "How many marks is the midterm examination worth?",
+    "answer": "Examinations and grading Each course is marked out of 100: quizzes 15 marks, assignments 10 marks, midterm examination 25 marks, and final examination 50 marks. [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "en-04",
+    "question": "How much does it cost to get a final paper rechecked?",
+    "answer": "To have a final paper rechecked, apply to the Controller of Examinations within 7 days of the result. [1]",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "en-05",
+    "question": "What happens if my cumulative GPA drops below 2.00?",
+    "answer": "A student whose cumulative GPA falls below 2.00 is placed on academic probation. [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "en-06",
+    "question": "Up to which week can I withdraw from a course?",
+    "answer": "After that, a student may withdraw from a course until the end of week 12, and the transcript shows the grade W. [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "en-07",
+    "question": "How much is the fee to freeze a semester?",
+    "answer": "A student may freeze a semester once in the degree. [1]",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "en-08",
+    "question": "What GPA do I need to keep the merit scholarship?",
+    "answer": "Scholarships The merit scholarship covers 50 percent of the tuition fee for the top 3 students in each batch. [1]",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "en-09",
+    "question": "What is the income limit for the need-based scholarship?",
+    "answer": "The need-based scholarship is open to students whose family income is below Rs. 80,000 per month. [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "en-10",
+    "question": "How many books can an undergraduate borrow, and for how long?",
+    "answer": "Undergraduate students may borrow up to 4 books for 14 days. [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-01",
+    "question": "بی ایس میں داخلے کے لیے انٹرمیڈیٹ میں کتنے فیصد نمبر ضروری ہیں؟",
+    "answer": "داخلے کی شرائط بی ایس پروگرام میں داخلے کے لیے انٹرمیڈیٹ میں کم از کم 60 فیصد نمبر لازمی ہیں۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-02",
+    "question": "داخلہ فارم جمع کروانے کی آخری تاریخ کیا ہے؟",
+    "answer": "داخلہ فارم کی آخری تاریخ 31 جولائی ہے۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-03",
+    "question": "میرٹ میں انٹری ٹیسٹ کا وزن کتنا ہے؟",
+    "answer": "داخلہ میرٹ میں انٹری ٹیسٹ کا وزن 50 فیصد انٹرمیڈیٹ کا وزن 40 فیصد اور میٹرک کا وزن 10 فیصد ہے۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-04",
+    "question": "بی ایس کمپیوٹر سائنس کی ٹیوشن فیس کتنی ہے؟",
+    "answer": "2- فیس اور اقساط بی ایس کمپیوٹر سائنس کی ٹیوشن فیس 120,000 روپے فی سمسٹر ہے۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-05",
+    "question": "فیس کی دوسری قسط کب تک ادا کرنی ہے؟",
+    "answer": "دوسری قسط 40 فیصد ہے اور آٹھویں ہفتے تک ادا کرنا ہوگی۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-06",
+    "question": "فیس دیر سے جمع کروانے پر روزانہ کتنا جرمانہ ہے؟",
+    "answer": "مقررہ تاریخ کے بعد فیس جمع کروانے پر روزانہ 200 روپے جرمانہ ہوگا۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-07",
+    "question": "داخلہ منسوخ کرنے پر فیس کتنے دن میں پوری واپس ملتی ہے؟",
+    "answer": "فیس کی واپسی کلاسیں شروع ہونے کے پہلے 7 دنوں میں داخلہ منسوخ کروانے پر ٹیوشن فیس کا 100 فیصد واپس کیا جائے گا۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-08",
+    "question": "فیس واپسی کی رقم کتنے دنوں میں بینک اکاؤنٹ میں آئے گی؟",
+    "answer": "رقم 20 کام کے دنوں میں بینک اکاؤنٹ میں منتقل کر دی le گی۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-09",
+    "question": "ہاسٹل کا کرایہ فی سمسٹر کتنا ہے؟",
+    "answer": "ہاسٹل کے قواعد ہاسٹل کا کرایہ 45,000 روپے فی سمسٹر ہے۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "ur-10",
+    "question": "ہاسٹل کا گیٹ رات کو کتنے بجے بند ہوتا ہے؟",
+    "answer": "ہاسٹل کا گیٹ رات 10 بجے بند ہو جاتا ہے۔ [1]",
+    "seconds": 0.0,
+    "correct": true,
+    "cited_right_page": true,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "x-01",
+    "question": "What is the hostel rent per semester?",
+    "answer": "I could not find this in the documents.",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": false,
+    "wrongly_refused": true,
+    "right_language": true
+  },
+  {
+    "id": "x-02",
+    "question": "Can I pay the semester fee in instalments?",
+    "answer": "I could not find this in the documents.",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": false,
+    "wrongly_refused": true,
+    "right_language": true
+  },
+  {
+    "id": "x-03",
+    "question": "When can guests visit the hostel?",
+    "answer": "I could not find this in the documents.",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": false,
+    "wrongly_refused": true,
+    "right_language": true
+  },
+  {
+    "id": "x-04",
+    "question": "لائبریری کی کتاب دیر سے واپس کرنے پر کتنا جرمانہ ہے؟",
+    "answer": "یہ معلومات دستاویزات میں نہیں ملیں۔",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": false,
+    "wrongly_refused": true,
+    "right_language": true
+  },
+  {
+    "id": "x-05",
+    "question": "میرٹ اسکالرشپ کتنے فیصد ٹیوشن فیس دیتی ہے؟",
+    "answer": "فیس کی واپسی کلاسیں شروع ہونے کے پہلے 7 دنوں میں داخلہ منسوخ کروانے پر ٹیوشن فیس کا 100 فیصد واپس کیا جائے گا۔ [1]",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": false,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "x-06",
+    "question": "حاضری کم از کم کتنے فیصد ہونی چاہیے؟",
+    "answer": "داخلے کی شرائط بی ایس پروگرام میں داخلے کے لیے انٹرمیڈیٹ میں کم از کم 60 فیصد نمبر لازمی ہیں۔ [1]",
+    "seconds": 0.0,
+    "correct": false,
+    "cited_right_page": false,
+    "wrongly_refused": false,
+    "right_language": true
+  },
+  {
+    "id": "none-01",
+    "question": "What is the salary of a lecturer?",
+    "answer": "I could not find this in the documents.",
+    "seconds": 0.0,
+    "correct": true,
+    "right_language": true
+  },
+  {
+    "id": "none-02",
+    "question": "Does the university have a swimming pool?",
+    "answer": "I could not find this in the documents.",
+    "seconds": 0.0,
+    "correct": true,
+    "right_language": true
+  },
+  {
+    "id": "none-03",
+    "question": "یونیورسٹی بس کا کرایہ کتنا ہے؟",
+    "answer": "یہ معلومات دستاویزات میں نہیں ملیں۔",
+    "seconds": 0.0,
+    "correct": true,
+    "right_language": true
+  },
+  {
+    "id": "none-04",
+    "question": "پی ایچ ڈی میں داخلے کی شرائط کیا ہیں؟",
+    "answer": "داخلے کی شرائط بی ایس پروگرام میں داخلے کے لیے انٹرمیڈیٹ میں کم از کم 60 فیصد نمبر لازمی ہیں۔ [1]",
+    "seconds": 0.0,
+    "correct": false,
+    "right_language": true
+  }
+]
