@@ -1,0 +1,14 @@
+# Deploys to Render: New > Blueprint, then pick this repository. It asks for the values below.
+services:
+  - type: web
+    name: hashia
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true
