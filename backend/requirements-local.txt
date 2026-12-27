@@ -1,0 +1,3 @@
+# For your own computer: adds a small built-in Postgres with pgvector, so there is nothing to install.
+-r requirements.txt
+pixeltable-pgserver==0.7.2
