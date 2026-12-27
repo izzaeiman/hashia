@@ -1,0 +1,95 @@
+/* Hashia (حاشیہ) is the margin of a page, where commentary was traditionally written.
+   Answers sit on the page; the passages that support them sit in the margin, past the red rule. */
+:root {
+  --ledger: #dfe9e1;
+  --sheet: #fbfdfb;
+  --ink: #14251d;
+  --faded: #4d6156;
+  --green: #1f4d3a;
+  --rule: #b5283a;
+  --marker: #ffe58a;
+  --latin: "Alegreya Sans", "Segoe UI", sans-serif;
+  --urdu: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ledger);
+  color: var(--ink);
+  font: 1.125rem/1.5 var(--latin), var(--urdu);
+  font-variant-numeric: lining-nums;
+}
+
+/* Nastaliq hangs diagonally, so it needs smaller type and much taller lines than Latin. */
+:lang(ur) { font-family: var(--latin), var(--urdu); line-height: 2.3; }
+:lang(ur) :lang(en) { line-height: 1.5; }
+
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.5; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+a { color: var(--green); text-underline-offset: 0.2em; }
+
+.plain { background: none; border: 0; padding: 0.4rem 0.5rem; color: var(--green); text-decoration: underline; text-underline-offset: 0.3em; }
+
+.restart { margin-inline-start: -0.5rem; }
+
+.page { max-width: 64rem; min-height: 100vh; margin: 0 auto; background: var(--sheet); padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem; }
+
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+h1 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.5rem); font-weight: 700; line-height: 1.15; }
+:lang(ur) h1 { font-size: clamp(1.35rem, 4vw, 2rem); line-height: 2.2; }
+.intro { margin: 0.25rem 0 1.5rem; color: var(--faded); }
+.notice { margin: 0 0 1.5rem; padding: 0.6rem 0.9rem; background: var(--marker); font-size: 1rem; }
+
+.examples { list-style: none; margin: 0 0 1.5rem; padding: 0; border-top: 1px solid var(--ledger); }
+.examples li { border-bottom: 1px solid var(--ledger); }
+.examples button { width: 100%; min-height: 3rem; padding: 0.35rem 0; border: 0; background: none; text-align: start; }
+.examples button:hover { background: var(--ledger); }
+
+.entry { display: grid; grid-template-columns: minmax(0, 1fr); padding: 0.75rem 0; border-top: 1px solid var(--ledger); scroll-margin-top: 1rem; }
+.entry .body { padding-block: 0.5rem 1rem; }
+.entry h2 { margin: 0 0 0.5rem; font-size: 1.125rem; font-weight: 700; color: var(--green); }
+.answer { margin: 0; font-size: 1.3rem; max-width: 34em; }
+.answer:lang(ur) { font-size: 1.15rem; line-height: 2.5; }
+.answer.missing { color: var(--faded); }
+.waiting { margin: 0; color: var(--faded); }
+.waiting::after { content: ""; display: inline-block; width: 1.5em; margin-inline-start: 0.4em; border-bottom: 2px solid var(--rule); animation: rule 1.2s ease-in-out infinite alternate; }
+@keyframes rule { from { width: 0.3em; } to { width: 4em; } }
+.error { margin: 0; color: var(--rule); }
+
+.nobreak { white-space: nowrap; }
+.cite { min-width: 1.6em; margin-inline: 0.15em; padding: 0 0.35em; border: 0; border-bottom: 2px solid var(--rule); background: none; color: var(--rule); font: 700 0.85em/1.6 var(--latin); }
+.cite:hover, .cite[aria-pressed="true"] { background: var(--marker); }
+
+.margin { list-style: none; margin: 0; padding: 0; border-inline-start: 3px double var(--rule); font-size: 1rem; }
+.margin li { position: relative; padding: 0.5rem 1rem 0.75rem 1rem; padding-inline-start: 2.4rem; }
+.margin li.active { background: var(--marker); }
+.margin .number { position: absolute; inset-inline-start: 0.9rem; top: 0.5rem; color: var(--rule); font: 700 1rem/1.5 var(--latin); }
+.margin .where { margin: 0; font-weight: 700; line-height: 1.5; }
+.margin .passage { margin: 0.25rem 0; max-height: 11em; overflow-y: auto; color: var(--faded); font-size: 0.95rem; }
+.margin .passage:lang(ur) { font-size: 0.85rem; line-height: 2.4; }
+.margin li.active .passage { color: var(--ink); }
+
+.ask { position: sticky; bottom: 0; display: flex; gap: 0.5rem; padding: 0.75rem 0; background: var(--sheet); border-top: 3px double var(--rule); }
+.ask input { flex: 1; min-width: 0; min-height: 3.25rem; padding: 0 0.9rem; border: 1px solid var(--faded); background: #fff; }
+.ask button, .documents form button { min-height: 3.25rem; padding: 0 1.4rem; border: 0; background: var(--green); color: #fff; font-weight: 700; }
+
+.documents { margin-top: 2rem; }
+.documents h2 { margin: 0 0 0.25rem; font-size: 1.125rem; }
+.documents ul { list-style: none; margin: 0 0 0.75rem; padding: 0; }
+.documents li { padding: 0.3rem 0; }
+.documents li span { margin-inline-start: 0.4rem; color: var(--faded); }
+.documents summary { cursor: pointer; padding: 0.5rem 0; color: var(--green); }
+.documents form { display: grid; gap: 0.9rem; max-width: 24rem; padding: 0.5rem 0; }
+.documents label { display: grid; gap: 0.25rem; }
+.documents input[type="password"] { min-height: 2.75rem; padding: 0 0.7rem; border: 1px solid var(--faded); background: #fff; }
+
+@media (min-width: 52rem) {
+  .entry { grid-template-columns: minmax(0, 1fr) 21rem; column-gap: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .waiting::after { animation: none; }
+}
